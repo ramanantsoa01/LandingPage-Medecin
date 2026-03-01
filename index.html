@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Dr Safidy – Médecin généraliste à Paris 7e. Consultations en cabinet et télémédecine. +300 patients satisfaits. Prenez RDV en ligne.">
+    <title>Dr Safidy — Médecin Généraliste · Paris 7e</title>
+    <link rel="icon" type="image/png" href="logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- ── NAV ── -->
+    <nav id="navbar">
+        <a href="#" class="logo">
+            <img src="logo.png" alt="Dr Safidy Logo" class="logo-img">
+            Dr Safidy
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">Le cabinet</a></li>
+            <li><a href="#temoignages">Avis</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="https://calendly.com" target="_blank" class="nav-cta">Prendre RDV</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger" onclick="toggleNav()">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <!-- ── HERO ── -->
+    <section class="hero" id="hero">
+        <div class="hero-mesh">
+            <div class="mesh-circle mesh-1"></div>
+            <div class="mesh-circle mesh-2"></div>
+            <div class="mesh-circle mesh-3"></div>
+        </div>
+        <div class="hero-inner">
+            <div class="hero-left">
+                <div class="hero-tag">
+                    <span class="tag-pulse"></span>
+                    Disponible cette semaine · Paris 7e
+                </div>
+                <h1 class="hero-title">
+                    <span class="line">Votre santé,</span>
+                    <span class="line accent">prise en charge</span>
+                    <span class="line">avec soin.</span>
+                </h1>
+                <p class="hero-desc">
+                    Médecine générale au cœur de Paris — consultations en cabinet,
+                    à domicile ou en télémédecine. Une écoute réelle, un suivi personnalisé.
+                </p>
+                <div class="hero-actions">
+                    <a href="https://calendly.com" target="_blank" class="btn btn-mint">📅 Prendre rendez-vous</a>
+                    <a href="tel:+33145000000" class="btn btn-outline">📞 01 45 00 00 00</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-num">300<sup>+</sup></div>
+                        <div class="stat-label">Patients satisfaits</div>
+                    </div>
+                    <div class="stat-sep"></div>
+                    <div class="stat">
+                        <div class="stat-num">12<sup>ans</sup></div>
+                        <div class="stat-label">D'expérience</div>
+                    </div>
+                    <div class="stat-sep"></div>
+                    <div class="stat">
+                        <div class="stat-num">4.9<sup>★</sup></div>
+                        <div class="stat-label">Note moyenne</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-right">
+                <div class="hero-card-main">
+                    <div class="doc-visual">
+                        <span class="doc-visual-icon">👩‍⚕️</span>
+                        <span class="doc-visual-text">Photo du Dr Safidy<br><small>(photo pro)</small></span>
+                    </div>
+                </div>
+                <div class="float-card float-card-1">
+                    <div class="fc-label">Dernier avis patient</div>
+                    <div class="fc-stars">★★★★★</div>
+                    <div class="fc-text">« Enfin un médecin qui prend le temps d'écouter »</div>
+                    <div class="fc-sub">— Marie L. · Patiente depuis 3 ans</div>
+                </div>
+                <div class="float-card float-card-2">
+                    <div class="fc-label">Prochain créneau</div>
+                    <div class="fc-avail">
+                        <span class="fc-dot"></span>
+                        <span class="fc-avail-text">Mercredi 14h00</span>
+                    </div>
+                    <div class="fc-sub" style="margin-top:.4rem">Réservation immédiate</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── TRUST STRIP ── -->
+    <div class="trust-strip">
+        <div class="trust-item"><span class="trust-icon">🔒</span> Réservation 100% sécurisée</div>
+        <div class="trust-item"><span class="trust-icon">⚡</span> Confirmation sous 2h</div>
+        <div class="trust-item"><span class="trust-icon">🏥</span> Conventionné Secteur 2</div>
+        <div class="trust-item"><span class="trust-icon">💳</span> Carte Vitale & Mutuelle acceptées</div>
+        <div class="trust-item"><span class="trust-icon">❌</span> Annulation gratuite 24h avant</div>
+    </div>
+
+    <!-- ── SERVICES ── -->
+    <section class="services" id="services">
+        <div class="services-header reveal">
+            <div class="section-label">Nos prestations</div>
+            <h2 class="section-title">Des soins pensés<br>pour vous</h2>
+        </div>
+        <div class="services-grid">
+            <div class="service-card reveal">
+                <div class="service-num">01</div>
+                <div class="service-icon-wrap">🩺</div>
+                <h3>Médecine générale</h3>
+                <p>Diagnostic, ordonnances, suivi global de votre santé et orientation vers les spécialistes adaptés.
+                </p>
+                <span class="service-duration">En cabinet · 25 min</span>
+                <span class="service-arrow">↗</span>
+            </div>
+            <div class="service-card reveal reveal-delay-1">
+                <div class="service-num">02</div>
+                <div class="service-icon-wrap">💻</div>
+                <h3>Téléconsultation</h3>
+                <p>Consultez par vidéo depuis chez vous. Idéal pour les suivis, renouvellements et questions urgentes.
+                </p>
+                <span class="service-duration">En ligne · 15 min</span>
+                <span class="service-arrow">↗</span>
+            </div>
+            <div class="service-card reveal reveal-delay-2">
+                <div class="service-num">03</div>
+                <div class="service-icon-wrap">🧪</div>
+                <h3>Bilan de santé</h3>
+                <p>Évaluation complète incluant analyses biologiques, bilan cardiovasculaire et prévention sur-mesure.
+                </p>
+                <span class="service-duration">En cabinet · 45 min</span>
+                <span class="service-arrow">↗</span>
+            </div>
+            <div class="service-card reveal">
+                <div class="service-num">04</div>
+                <div class="service-icon-wrap">💉</div>
+                <h3>Vaccinations</h3>
+                <p>Toutes les vaccinations recommandées pour adultes et enfants selon le calendrier en vigueur.</p>
+                <span class="service-duration">Sur RDV · 15 min</span>
+                <span class="service-arrow">↗</span>
+            </div>
+            <div class="service-card reveal reveal-delay-1">
+                <div class="service-num">05</div>
+                <div class="service-icon-wrap">🧠</div>
+                <h3>Santé mentale</h3>
+                <p>Écoute clinique de première ligne, gestion du burn-out et orientation vers un réseau qualifié.</p>
+                <span class="service-duration">En cabinet · 40 min</span>
+                <span class="service-arrow">↗</span>
+            </div>
+            <div class="service-card reveal reveal-delay-2">
+                <div class="service-num">06</div>
+                <div class="service-icon-wrap">🏠</div>
+                <h3>Visite à domicile</h3>
+                <p>Déplacement pour les patients à mobilité réduite, personnes âgées ou urgences médicales.</p>
+                <span class="service-duration">À domicile · Paris 7e</span>
+                <span class="service-arrow">↗</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── ABOUT ── -->
+    <section class="about" id="about">
+        <div class="about-inner">
+            <div class="about-left reveal">
+                <div class="about-img-frame">
+                    <div class="about-ph">
+                        <span class="about-ph-icon">👩‍⚕️</span>
+                        <span class="about-ph-text">Photo professionnelle du médecin</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-right reveal reveal-delay-1">
+                <div class="section-label">Le cabinet</div>
+                <h2 class="section-title">Dr Safidy,<br>médecin généraliste</h2>
+                <p class="about-quote">
+                    « Je crois que chaque patient mérite d'être entendu dans sa globalité — pas seulement ses symptômes,
+                    mais sa vie, ses peurs et ses espoirs. »
+                </p>
+                <p class="about-body">
+                    Installée à Paris depuis 2012, le Dr Safidy pratique une médecine générale avec une attention
+                    particulière portée à la prévention, à l'écoute active et à la prise en charge globale. Elle
+                    accompagne des patients de tous âges, avec un suivi longitudinal et un réseau de spécialistes de
+                    confiance.
+                </p>
+                <div class="creds">
+                    <div class="cred">
+                        <div class="cred-icon">🎓</div>
+                        <div class="cred-text">
+                            Diplôme d'État de Docteur en Médecine
+                            <small>Université Paris-Descartes (Paris V) — 2011</small>
+                        </div>
+                    </div>
+                    <div class="cred">
+                        <div class="cred-icon">📜</div>
+                        <div class="cred-text">
+                            DU Médecine du Sport & Nutrition
+                            <small>Hôpital Lariboisière — 2013</small>
+                        </div>
+                    </div>
+                    <div class="cred">
+                        <div class="cred-icon">🏥</div>
+                        <div class="cred-text">
+                            Membre de l'Ordre National des Médecins
+                            <small>N° RPPS : 10 003 456 789</small>
+                        </div>
+                    </div>
+                    <div class="cred">
+                        <div class="cred-icon">🌐</div>
+                        <div class="cred-text">
+                            Certification Télémédecine HAS
+                            <small>Certifiée et renouvelée en 2022</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── BOOKING CTA ── -->
+    <div class="booking-cta" id="rdv">
+        <div class="booking-cta-inner">
+            <div class="section-label" style="justify-content:center">Prise de rendez-vous</div>
+            <h2>Réservez votre consultation<br>dès maintenant</h2>
+            <p>Les créneaux se remplissent vite. Choisissez votre canal préféré et obtenez une confirmation immédiate.
+            </p>
+            <div class="booking-grid">
+                <a href="https://calendly.com" target="_blank" class="book-btn book-btn-primary">📅 Réserver sur
+                    Calendly</a>
+                <a href="https://wa.me/33600000000" target="_blank" class="book-btn book-btn-wa"><svg class="wa-icon"
+                        viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.414 0 .004 5.411.001 12.045a11.871 11.871 0 001.592 5.96L0 24l6.117-1.605a11.803 11.803 0 005.925 1.588h.005c6.632 0 12.042-5.411 12.045-12.046a11.85 11.85 0 00-3.468-8.412z" />
+                    </svg> WhatsApp</a>
+                <a href="tel:+33140000000" class="book-btn book-btn-tel">📞 01 40 00 00 00</a>
+            </div>
+            <div class="booking-micro">
+                <span>🔒 Données sécurisées</span>
+                <span>⚡ Confirmation sous 2h</span>
+                <span>❌ Annulation gratuite</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ── TESTIMONIALS ── -->
+    <section class="testimonials" id="temoignages">
+        <div class="testimonials-header">
+            <div>
+                <div class="section-label">Avis patients</div>
+                <h2 class="section-title">Ils nous font confiance</h2>
+            </div>
+            <p class="section-sub" style="font-size:.9rem">
+                Plus de 300 patients accompagnés.<br>Note moyenne <strong style="color:var(--mint)">4.9/5</strong> sur
+                Calendly & Google.
+            </p>
+        </div>
+        <div class="t-grid">
+            <div class="t-card t-card-featured reveal">
+                <span class="t-badge">★ Avis vedette</span>
+                <div class="t-quote-icon">"</div>
+                <div class="t-stars">★★★★★</div>
+                <p class="t-text">Le Dr Safidy prend vraiment le temps d'écouter. Pour la première fois, je me suis
+                    sentie comprise sans avoir l'impression d'être pressée. La prise de rendez-vous en ligne est simple
+                    et la confirmation immédiate. Je recommande à toute ma famille et mes amis sans la moindre
+                    hésitation.</p>
+                <div class="t-author-wrap">
+                    <div class="t-avatar">ML</div>
+                    <div>
+                        <div class="t-name">Marie L.</div>
+                        <div class="t-meta">Patiente depuis 3 ans · Paris 7e · Calendly ✓</div>
+                    </div>
+                </div>
+            </div>
+            <div class="t-card reveal reveal-delay-1">
+                <span class="t-badge">Calendly ✓</span>
+                <div class="t-stars">★★★★★</div>
+                <p class="t-text">Très professionnel et à l'écoute. J'ai pu obtenir un créneau rapidement et le cabinet
+                    est parfaitement situé. Excellent suivi post-consultation.</p>
+                <div class="t-author-wrap">
+                    <div class="t-avatar">TR</div>
+                    <div>
+                        <div class="t-name">Thomas R.</div>
+                        <div class="t-meta">Patient · Paris 15e</div>
+                    </div>
+                </div>
+            </div>
+            <div class="t-card reveal reveal-delay-2">
+                <span class="t-badge">Google ✓</span>
+                <div class="t-stars">★★★★★</div>
+                <p class="t-text">La téléconsultation m'a évité un déplacement stressant. Ordonnance reçue par email en
+                    quelques minutes. Parfait !</p>
+                <div class="t-author-wrap">
+                    <div class="t-avatar">SB</div>
+                    <div>
+                        <div class="t-name">Anonyme.</div>
+                        <div class="t-meta">Téléconsultation · Lyon</div>
+                    </div>
+                </div>
+            </div>
+            <div class="t-card reveal">
+                <span class="t-badge">Calendly ✓</span>
+                <div class="t-stars">★★★★★</div>
+                <p class="t-text">Suivi pour un burn-out difficile. Le Dr Safidy a su trouver les mots justes et
+                    m'orienter vers les bons spécialistes. Accompagnement humain et compétent.</p>
+                <div class="t-author-wrap">
+                    <div class="t-avatar">PD</div>
+                    <div>
+                        <div class="t-name">Pierre D.</div>
+                        <div class="t-meta">Patient · Paris 8e</div>
+                    </div>
+                </div>
+            </div>
+            <div class="t-card reveal reveal-delay-1">
+                <span class="t-badge">Google ✓</span>
+                <div class="t-stars">★★★★★</div>
+                <p class="t-text">Cabinet agréable, médecin ponctuelle et claire dans ses explications. Je n'irai plus
+                    ailleurs, c'est définitif.</p>
+                <div class="t-author-wrap">
+                    <div class="t-avatar">AC</div>
+                    <div>
+                        <div class="t-name">Amina C.</div>
+                        <div class="t-meta">Patiente · Paris 6e</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── PROCESS ── -->
+    <section class="process">
+        <div class="process-inner">
+            <div class="process-left reveal">
+                <div class="section-label">Comment ça marche</div>
+                <h2 class="section-title">Votre RDV en<br>3 étapes</h2>
+                <p class="section-sub">Rapide, simple, sans paperasse. Du choix du créneau à la consultation, tout est
+                    fluide.</p>
+            </div>
+            <div class="process-steps">
+                <div class="process-step reveal">
+                    <div class="step-icon">01</div>
+                    <div class="step-body">
+                        <h3>Choisissez votre créneau</h3>
+                        <p>Sélectionnez un horaire sur Calendly, par WhatsApp ou par téléphone — disponible 24h/24. En
+                            cabinet, à domicile ou en téléconsultation.</p>
+                    </div>
+                </div>
+                <div class="process-step reveal reveal-delay-1">
+                    <div class="step-icon">02</div>
+                    <div class="step-body">
+                        <h3>Confirmation immédiate</h3>
+                        <p>Recevez votre confirmation par SMS et email en moins de 2h. Un rappel automatique vous est
+                            envoyé 48h avant votre rendez-vous.</p>
+                    </div>
+                </div>
+                <div class="process-step reveal reveal-delay-2">
+                    <div class="step-icon">03</div>
+                    <div class="step-body">
+                        <h3>Consultez en sérénité</h3>
+                        <p>Une consultation attentive, sans précipitation. Ordonnance électronique envoyée par email.
+                            Dossier patient sécurisé et accessible en ligne.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── URGENCY + SLOTS ── -->
+    <section class="urgency-section">
+        <div class="urgency-inner">
+            <div class="urgency-left reveal">
+                <div class="section-label">Pourquoi choisir notre cabinet</div>
+                <h2 class="section-title">Ne tardez pas<br>à consulter</h2>
+                <p class="section-sub">Chaque semaine, des patients doivent attendre faute d'avoir réservé à temps. Ne
+                    laissez pas votre santé au hasard.</p>
+                <div class="why-list">
+                    <div class="why-item">
+                        <div class="why-check">✓</div>Consultations de 25 à 45 min — jamais bâclées
+                    </div>
+                    <div class="why-item">
+                        <div class="why-check">✓</div>Créneaux respectés à l'heure, sans attente
+                    </div>
+                    <div class="why-item">
+                        <div class="why-check">✓</div>Carte Vitale, mutuelles et tiers payant acceptés
+                    </div>
+                    <div class="why-item">
+                        <div class="why-check">✓</div>Ordonnance électronique en temps réel
+                    </div>
+                    <div class="why-item">
+                        <div class="why-check">✓</div>Dossier médical sécurisé et accessible 24h/24
+                    </div>
+                    <div class="why-item">
+                        <div class="why-check">✓</div>Réseau de spécialistes partenaires pour orientations rapides
+                    </div>
+                </div>
+                <a href="#rdv" class="btn btn-mint">📅 Réserver maintenant — Gratuit</a>
+            </div>
+            <div class="reveal reveal-delay-1">
+                <div class="slots-panel">
+                    <div class="slots-header">
+                        <span class="slots-title">Créneaux disponibles</span>
+                        <span class="slots-live"><span class="logo-dot"></span>Mis à jour en direct</span>
+                    </div>
+                    <div class="slots-body">
+                        <div class="slot-row taken">
+                            <span class="slot-date">Lun. 24 fév. — 09:00</span>
+                            <span class="slot-badge">Complet</span>
+                        </div>
+                        <div class="slot-row taken">
+                            <span class="slot-date">Mar. 25 fév. — 10:30</span>
+                            <span class="slot-badge">Complet</span>
+                        </div>
+                        <div class="slot-row open">
+                            <span class="slot-date">Mer. 26 fév. — 14:00</span>
+                            <span class="slot-badge">Disponible</span>
+                        </div>
+                        <div class="slot-row open">
+                            <span class="slot-date">Jeu. 27 fév. — 11:00</span>
+                            <span class="slot-badge">Disponible</span>
+                        </div>
+                        <div class="slot-row open">
+                            <span class="slot-date">Ven. 28 fév. — 16:30</span>
+                            <span class="slot-badge">Disponible</span>
+                        </div>
+                    </div>
+                    <div class="slots-footer">
+                        <a href="#rdv" class="btn btn-mint" style="width:100%; justify-content:center; display:flex;">
+                            🔒 Réserver un créneau
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── CONTACT ── -->
+    <section class="contact" id="contact">
+        <div class="section-label reveal">Nous trouver</div>
+        <h2 class="section-title reveal" style="margin-bottom:3rem">Informations pratiques</h2>
+        <div class="contact-inner">
+            <div class="contact-cards">
+                <div class="contact-card reveal">
+                    <div class="contact-card-icon">📍</div>
+                    <div class="contact-card-body">
+                        <strong>Adresse</strong>
+                        <span>42, avenue de la Bourdonnais<br>75007 Paris — Métro École Militaire (L8)</span>
+                    </div>
+                </div>
+                <div class="contact-card reveal">
+                    <div class="contact-card-icon">📞</div>
+                    <div class="contact-card-body">
+                        <strong>Téléphone</strong>
+                        <span><a href="tel:+33140000000">01 40 00 00 00</a><br>Secrétariat lun.–ven.</span>
+                    </div>
+                </div>
+                <div class="contact-card reveal">
+                    <div class="contact-card-icon">📧</div>
+                    <div class="contact-card-body">
+                        <strong>Email</strong>
+                        <span><a href="mailto:contact@dr-safidy.fr">contact@dr-safidy.fr</a><br>Réponse sous
+                            24h</span>
+                    </div>
+                </div>
+                <div class="contact-card reveal">
+                    <div class="contact-card-icon">🕐</div>
+                    <div class="contact-card-body">
+                        <strong>Horaires</strong>
+                        <div class="hours-table">
+                            <div class="h-row"><span class="h-day">Lundi</span><span class="h-time">8h30–18h30</span>
+                            </div>
+                            <div class="h-row"><span class="h-day">Mardi</span><span class="h-time">8h30–18h30</span>
+                            </div>
+                            <div class="h-row"><span class="h-day">Mercredi</span><span class="h-time">9h00–17h00</span>
+                            </div>
+                            <div class="h-row"><span class="h-day">Jeudi</span><span class="h-time">8h30–18h30</span>
+                            </div>
+                            <div class="h-row"><span class="h-day">Vendredi</span><span class="h-time">8h30–16h00</span>
+                            </div>
+                            <div class="h-row"><span class="h-day">Samedi</span><span class="h-time">9h00–12h00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="map-frame reveal">
+                <!-- Replace src with your Google Maps embed URL -->
+                <div class="map-ph-icon">🗺️</div>
+                <div class="map-ph-text">
+                    <strong style="color:var(--text); font-size:.95rem">42, avenue de la Bourdonnais</strong><br>
+                    75007 Paris, France<br><br>
+                    Remplacez cette zone par un iframe Google Maps
+                </div>
+                <a href="https://maps.google.com/?q=42+avenue+de+la+Bourdonnais+75007+Paris" target="_blank"
+                    class="btn btn-outline" style="font-size:.8rem; padding:.65rem 1.4rem;">
+                    🗺️ Ouvrir dans Google Maps
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── FORM ── -->
+    <section class="form-section">
+        <div class="form-wrap">
+            <div class="section-label reveal">Nous écrire</div>
+            <h2 class="section-title reveal">Une question ?<br>Contactez-nous</h2>
+            <form onsubmit="handleForm(event)">
+                <div class="form-grid">
+                    <div class="fgroup reveal">
+                        <label>Prénom *</label>
+                        <input type="text" placeholder="Marie" required>
+                    </div>
+                    <div class="fgroup reveal reveal-delay-1">
+                        <label>Nom *</label>
+                        <input type="text" placeholder="Dupont" required>
+                    </div>
+                    <div class="fgroup reveal">
+                        <label>Email *</label>
+                        <input type="email" placeholder="marie@email.fr" required>
+                    </div>
+                    <div class="fgroup reveal reveal-delay-1">
+                        <label>Téléphone</label>
+                        <input type="tel" placeholder="06 00 00 00 00">
+                    </div>
+                    <div class="fgroup full reveal">
+                        <label>Motif *</label>
+                        <select required>
+                            <option value="" disabled selected>Sélectionnez un motif</option>
+                            <option>Consultation générale</option>
+                            <option>Téléconsultation</option>
+                            <option>Bilan de santé</option>
+                            <option>Vaccination</option>
+                            <option>Renouvellement d'ordonnance</option>
+                            <option>Autre</option>
+                        </select>
+                    </div>
+                    <div class="fgroup full reveal">
+                        <label>Message</label>
+                        <textarea placeholder="Décrivez votre demande..."></textarea>
+                    </div>
+                </div>
+                <button type="submit" class="form-submit reveal">✉️ Envoyer ma demande</button>
+                <p class="form-security">🔒 Données chiffrées · Conformité RGPD · Jamais revendues</p>
+            </form>
+        </div>
+    </section>
+
+    <!-- ── FOOTER ── -->
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <a href="#" class="logo"><img src="logo.png" alt="Dr Safidy Logo" class="logo-img">Dr Safidy</a>
+                <p>Cabinet de médecine générale au cœur du 7e arrondissement de Paris. Une médecine humaine, attentive
+                    et moderne.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Navigation</h4>
+                <ul>
+                    <li><a href="#services">Nos services</a></li>
+                    <li><a href="#about">Le cabinet</a></li>
+                    <li><a href="#temoignages">Avis patients</a></li>
+                    <li><a href="#contact">Contact & accès</a></li>
+                    <li><a href="#rdv">Prendre rendez-vous</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="tel:+33140000000">📞 01 40 00 00 00</a></li>
+                    <li><a href="mailto:contact@dr-safidy.fr">📧 Email</a></li>
+                    <li><a href="https://wa.me/33600000000"><svg class="wa-icon" viewBox="0 0 24 24"
+                                xmlns="http://www.w3.org/2000/svg" style="width:1rem;height:1rem">
+                                <path
+                                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.414 0 .004 5.411.001 12.045a11.871 11.871 0 001.592 5.96L0 24l6.117-1.605a11.803 11.803 0 005.925 1.588h.005c6.632 0 12.042-5.411 12.045-12.046a11.85 11.85 0 00-3.468-8.412z" />
+                            </svg> WhatsApp</a></li>
+                    <li><a href="https://calendly.com">📅 Calendly</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2025 Dr Safidy — Tous droits réservés</span>
+            <div class="footer-links">
+                <a href="#">Mentions légales</a>
+                <a href="#">Confidentialité</a>
+                <a href="#">RGPD</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ── FLOATING ── -->
+    <div class="floating">
+        <a href="https://wa.me/33600000000" class="float-wa" target="_blank" title="WhatsApp"><svg class="wa-icon"
+                viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" style="width:1.5rem;height:1.5rem">
+                <path
+                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.414 0 .004 5.411.001 12.045a11.871 11.871 0 001.592 5.96L0 24l6.117-1.605a11.803 11.803 0 005.925 1.588h.005c6.632 0 12.042-5.411 12.045-12.046a11.85 11.85 0 00-3.468-8.412z" />
+            </svg></a>
+        <a href="https://calendly.com" target="_blank" class="float-main">📅 Prendre RDV</a>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
